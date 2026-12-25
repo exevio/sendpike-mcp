@@ -1,0 +1,10 @@
+{
+  "name": "sendpike",
+  "version": "1.0.0",
+  "description": "Send transactional email, see why a message did not arrive, and set up projects and domains.",
+  "mcpServers": {
+    "sendpike": {
+      "httpUrl": "https://mcp.sendpike.com"
+    }
+  }
+}

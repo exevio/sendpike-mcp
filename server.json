@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sendpike/sendpike",
+  "title": "SendPike",
+  "description": "Send transactional email, see why a message did not arrive, and set up projects and domains.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sendpike.com/docs/mcp/",
+  "icons": [
+    { "src": "https://sendpike.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://sendpike.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.sendpike.com" }]
+}
