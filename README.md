@@ -4,11 +4,9 @@
 
 [SendPike](https://sendpike.com) sends the email your app depends on: sign-in codes, password resets and notifications. Connect your AI assistant and ask why a message did not arrive, check delivery, or set up a new app.
 
-| | |
-|---|---|
-| **Address** | `https://mcp.sendpike.com` |
-| **Transport** | Streamable HTTP |
-| **Sign-in** | OAuth in the browser, or a token |
+- **Address:** `https://mcp.sendpike.com`
+- **Transport:** Streamable HTTP
+- **Sign-in:** OAuth in the browser, or a token
 
 You need a [SendPike account](https://app.sendpike.com).
 
@@ -40,7 +38,7 @@ gemini extensions install https://github.com/exevio/sendpike-mcp
 
 ## What to ask
 
-- Why did ana@example.net not get the sign-in code?
+- Why did `ana@example.net` not get the sign-in code?
 - How much mail bounced in Parkly this week, and why?
 - Is example.com set up correctly?
 - Add a project Parkly with the domain example.com and send me a test email.
