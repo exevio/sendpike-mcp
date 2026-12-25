@@ -3,11 +3,32 @@
   "name": "com.sendpike/sendpike",
   "title": "SendPike",
   "description": "Send transactional email, see why a message did not arrive, and set up projects and domains.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/exevio/sendpike-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://sendpike.com/docs/mcp/",
   "icons": [
-    { "src": "https://sendpike.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
-    { "src": "https://sendpike.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://sendpike.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://sendpike.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ],
-  "remotes": [{ "type": "streamable-http", "url": "https://mcp.sendpike.com" }]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sendpike.com"
+    }
+  ]
 }
