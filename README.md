@@ -2,7 +2,9 @@
 
 # SendPike MCP server
 
-[SendPike](https://sendpike.com) sends the email your app depends on: sign-in codes, password resets and notifications. Connect your AI assistant and ask why a message did not arrive, check delivery, or set up a new app.
+[SendPike](https://sendpike.com) sends the transactional email your app depends on: sign-in codes, password resets, receipts and notifications. Send by API, by SMTP or, with this MCP server, straight from your AI assistant.
+
+Projects, workspaces and team members are free. You pay only for the emails you send, and the first ones every month are free: [pricing](https://sendpike.com/pricing/).
 
 - **Address:** `https://mcp.sendpike.com`
 - **Transport:** Streamable HTTP
@@ -38,25 +40,25 @@ gemini extensions install https://github.com/exevio/sendpike-mcp
 
 ## What to ask
 
-- Why did `ana@example.net` not get the sign-in code?
-- How much mail bounced in Parkly this week, and why?
-- Is example.com set up correctly?
 - Add a project Parkly with the domain example.com and send me a test email.
+- Send a test email from Parkly to `ana@example.net`.
+- How did email from Parkly do this week?
+- Is example.com set up correctly?
 
 ## Tools
 
 | Tool | Kind | What it does |
 |---|---|---|
+| `send_email` | Write | Sends one message |
+| `create_project` | Write | Creates a project |
+| `add_domain` | Write | Adds a domain and answers its DNS records |
+| `reactivate_recipient` | Write | Takes an address off the suppression list |
 | `list_projects` | Read | Your projects, with 30-day counts and health |
 | `get_stats` | Read | Volume, delivery and bounce numbers |
 | `search_activity` | Read | Finds messages by recipient, tag, status or time |
 | `get_message` | Read | The full journey of one message, explained |
 | `list_suppressions` | Read | Who is suppressed, and why |
 | `check_domain` | Read | Domain status, and what to fix |
-| `send_email` | Write | Sends one message |
-| `reactivate_recipient` | Write | Takes an address off the suppression list |
-| `create_project` | Write | Creates a project |
-| `add_domain` | Write | Adds a domain and answers its DNS records |
 
 ## You stay in control
 

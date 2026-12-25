@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.sendpike/sendpike",
   "title": "SendPike",
-  "description": "Send transactional email, see why a message did not arrive, and set up projects and domains.",
-  "version": "1.0.1",
+  "description": "Send your app’s transactional email. Projects, workspaces and team are free; pay only for email.",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/exevio/sendpike-mcp",
     "source": "github"
