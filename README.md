@@ -62,9 +62,9 @@ gemini extensions install https://github.com/exevio/sendpike-mcp
 
 ## You stay in control
 
-- An assistant reaches only the one space you choose.
-- It only reads, until an owner or admin allows it to send and change things.
-- Every call is in the audit log, and you can disconnect an assistant at any time.
+- An assistant reaches only the workspaces you choose, and you can change that at any time.
+- It only reads, until an owner or admin of a workspace allows assistants to send and change things there.
+- Every call is in the audit log, and you can disconnect an assistant whenever you want.
 
 ## Links
 
